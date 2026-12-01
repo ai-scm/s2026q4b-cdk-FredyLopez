@@ -24,24 +24,7 @@ El flujo general de trabajo es:
 4. CloudFormation utiliza esa plantilla para aprovisionar y administrar los recursos en AWS.
 5. Los recursos quedan disponibles en la cuenta y región configuradas.
 
-```text
-Código TypeScript
-       |
-       v
-    AWS CDK
-       |
-       | cdk synth
-       v
-Plantilla CloudFormation
-       |
-       | cdk deploy
-       v
- AWS CloudFormation
-       |
-       v
-Recursos en AWS
-(Lambda, S3, IAM, etc.)
-```
+![Flujo](./evidence/cdk-flow.png)
 
 ### 2.2. Conceptos fundamentales
 
